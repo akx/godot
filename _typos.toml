@@ -1,0 +1,60 @@
+[files]
+extend-exclude = [
+	"*.xml",
+	"AUTHORS.md",
+	"CHANGELOG.md",
+	"core/string/locales.h",
+	"thirdparty",
+]
+
+[type.po]
+extend-glob = ["*.po"]
+check-file = false
+
+[type.DotSettings]
+extend-glob = ["*.DotSettings"]
+
+[type.DotSettings.extend-words]
+shemas = "shemas"
+
+[default.extend-words]
+# False positives
+aout = "aout"
+ba = "ba"
+beng = "beng"  # bengali
+blockin = "blockin"
+divy = "divy"
+findn = "findn"
+fnd = "fnd"
+nd = "nd"
+nto = "nto"
+numer = "numer" # "numerator"
+ot = "ot"
+png = "png"
+pngs = "pngs"
+teh = "teh"
+uscaled = "uscaled"
+writen = "writen"
+
+# Acronyms and known terms
+alph = "alph"
+lod = "lod"
+wdth = "wdth" # opentype width tag
+
+# Legacy spelling
+contro = "contro"
+datas = "datas"
+lamda = "lamda"
+metalness = "metalness"
+offseted = "offseted"
+propertys = "propertys"
+seeked = "seeked"
+shrinked = "shrinked"
+unparented = "unparented"
+visbility = "visbility"
+
+# Fixes
+curreny = "current"
+intance = "instance"
+trianges = "triangles"
+wraped = "wrapped"
